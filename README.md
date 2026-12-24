@@ -20,24 +20,4 @@
 3. Выполнить [demo.sql](sql/demo.sql), это один раз. Он заполняет базу книгами, партиями, продажами, возвратом и резервом. Даты считаются от дня запуска.
 4. Открыть [test.sql](sql/test.sql) и гонять запросы по одному. Примеры с ошибками в конце файла закомментированы, их надо раскомментировать и запускать по одному.
 
-Если нужно через консоль:
-
-```
-mysql -u root -p --default-character-set=utf8mb4 < sql/variant20_zadanie1.sql
-mysql -u root -p --default-character-set=utf8mb4 < sql/variant20_zadanie2.sql
-mysql -u root -p --default-character-set=utf8mb4 < sql/variant20_zadanie3.sql
-mysql -u root -p --default-character-set=utf8mb4 < sql/variant20_zadanie4.sql
-mysql -u root -p --default-character-set=utf8mb4 < sql/demo.sql
-mysql -u root -p --default-character-set=utf8mb4 < sql/test.sql
-```
-
-Если роль seller_role уже есть в базе, скрипт её пересоздаст.
-
-## Что получается
-
-```
-SELECT * FROM v_top_authors;
-SELECT * FROM v_top_genres;
-SELECT * FROM v_availability;
-```
 
