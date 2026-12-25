@@ -8,7 +8,7 @@
 
 ## Задания
 
-- [Задание 1. Нормализация](sql/variant20_zadanie1.sql)
-- [Задание 2. Схема](sql/variant20_zadanie2.sql)
-- [Задание 3. Логика](sql/variant20_zadanie3.sql)
-- [Задание 4. Миграция](sql/variant20_zadanie4.sql)
+- [Задание 1. Нормализация](variant20_zadanie1.sql)
+- [Задание 2. Схема](variant20_zadanie2.sql)
+- [Задание 3. Логика](variant20_zadanie3.sql)
+- [Задание 4. Миграция](variant20_zadanie4.sql)
